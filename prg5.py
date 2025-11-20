@@ -1,6 +1,6 @@
 import sys
 
-sys.argv = ["simple_interest.py", "10000", "5", "2"]
+sys.argv = ["simple_interest.py", "15000", "4.5", "3"]
 if len(sys.argv) != 4:
     print("Usage: python simple_interest.py <principal> <rate> <time>")
     sys.exit(1)
